@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Storm icon">
+  <path d="M32 70c-8 0-14-6-14-14s6-14 14-14c1 0 2 0 3 0 4-12 15-20 28-20 13 0 24 8 28 20 1 0 2 0 3 0 8 0 14 6 14 14s-6 14-14 14H32z" fill="#CBD5E1" />
+  <ellipse cx="64" cy="66" rx="40" ry="24" fill="#F8FAFC" />
+  <path d="M62 90l-12 24h14l-4 18 18-28h-14l4-14z" fill="#FACC15" stroke="#EAB308" stroke-width="2" />
+</svg>

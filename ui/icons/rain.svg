@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Rain icon">
+  <path d="M32 70c-8 0-14-6-14-14s6-14 14-14c1 0 2 0 3 0 4-12 15-20 28-20 13 0 24 8 28 20 1 0 2 0 3 0 8 0 14 6 14 14s-6 14-14 14H32z" fill="#CBD5E1" />
+  <ellipse cx="64" cy="66" rx="40" ry="24" fill="#F8FAFC" />
+  <g fill="#60A5FA">
+    <path d="M48 96c2 0 4 2 4 4s-2 4-4 4-4-2-4-4 2-4 4-4z" />
+    <path d="M64 96c2 0 4 2 4 4s-2 4-4 4-4-2-4-4 2-4 4-4z" />
+    <path d="M80 96c2 0 4 2 4 4s-2 4-4 4-4-2-4-4 2-4 4-4z" />
+    <path d="M44 108c3 0 6 3 6 6s-3 6-6 6-6-3-6-6 3-6 6-6z" />
+  </g>
+</svg>

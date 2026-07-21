@@ -1,0 +1,23 @@
+{
+  "city": "Kaliningrad",
+  "latitude": "-33.8688",
+  "longitude": "151.2093",
+  "timezone": "Australia/Sydney",
+  "x": "20",
+  "y": "20",
+  "width": "320",
+  "height": "180",
+  "theme": "Solarized",
+  "demo_mode": false,
+  "topmost": true,
+  "icon_animation": true,
+  "opacity": 0.97,
+  "show_hints": true,
+  "compact_mode": true,
+  "desktop_only": false,
+  "icon_sunny": true,
+  "icon_cloudy": true,
+  "icon_rain": true,
+  "icon_snow": true,
+  "icon_storm": true
+}
